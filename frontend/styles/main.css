@@ -1,6 +1,15 @@
 @import "_fonts.css";
 @import "_resets.css";
 
+/* Pfeile (Inter Light, SIL Open Font License): verhindert, dass iPhones ↗ als Emoji anzeigen */
+@font-face {
+  font-family: "Pfeile";
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAKMAAwAAAAABNgAAAI9AAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgAEwKgXSBVQE2AiQDFAsMAAQgBYJiByAb2gMgHgVuOzOe6HQFjk9XVAqLINrvN/veHWrJJNG8iTdtpokfOlRCJNKidZJ4afD3+/vOB5B27lsCyV9YMUOqUJOrMR2MWwP/A+fUDaxSU2wjnkjRKNqjhPfgE6ZQtBddoI2OP/Q7X6S+smNtT2NXFajTzQRuKTI+HagS/AcE6oyyhpeMx77ML9ODVAhanHJtjAGJPE58wu1WVjypFBOZVHIQh/4N2NpOSIPtgU5sgLL9xwf+A+INAemAdIp+TBQo0YEg0IFoBqhTo1AMdGLd2MA/e9pPvBQ/Gh+1uD+BE2ZQhxKzwDEACRBC0MnteRWVGUXH58lHVwwB8G8uI08uUmSCTMXZVdr+OZ2Pa2+5iDi9TJVnldfSCddXWbPn/lWZtVtXfufndGa0ZrawUVYWhhp76l69tQz3hIYEdw0j6uWkHkQI4m8hhAaxlygNpWV4v6aNGIq7aGmBrav9hqFE5ho16Tokycx5hpGT47xCd00KHkumrDIThxuGAQSShR5J+Xwux/+XqgZ87ve6AvC7zlyHe6qesxRAqQDBz9t3AuB+VA3Q5jyHizZ9HY2Dqj64AYGsEw5SbVm1HQSRarEBWj50SeYLTS740pqy4STjsynr/7lKly9YZGBUrYSKglIZxJUzF56QdEoySAy9MjIlkGQlDNRkCpVBQpQro2RQolTsxI/99lQyCuW08pVw58iZMxd+FFTKOPDhypWLAjIyRdz4SZUmQRq/VDoAmdaz86BioIeqy7iAAK2/XhUAAA==") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  unicode-range: U+2190, U+2192, U+2197, U+FE0E;
+}
+
 /* Definition of base styles. */
 :root {
   /* colors mein portfolio*/
@@ -22,8 +31,8 @@
   --header-h: 100px;                          /* wird per JS mit der echten Höhe überschrieben */
 
   /* fonts */
-  --font-heading: "Marcellus", serif;
-  --font-body: "Mulish", sans-serif;
+  --font-heading: "Marcellus", "Pfeile", serif;
+  --font-body: "Mulish", "Pfeile", sans-serif;
 
   /* font sizes */
   --fs-display: clamp(2.6rem, 5.6vw, 6rem);   /* ABOUT ME ! / LET'S TALK ! (96px) */
