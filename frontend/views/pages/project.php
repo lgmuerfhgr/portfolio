@@ -40,7 +40,7 @@ $images = array_values(array_filter(
                     <div class="text"><?= format_rich_text($project['skills']) ?></div>
                 <?php endif; ?>
                 <?php if ($project['link']) : ?>
-                    <a class="button" href="<?= esc_url($project['link']) ?>" target="_blank" rel="noopener"><?= esc_html($project['link_label']) ?> ↗</a>
+                    <a class="button" href="<?= esc_url($project['link']) ?>" target="_blank" rel="noopener"><?= esc_html($project['link_label']) ?> ↗&#xFE0E;</a>
                 <?php endif; ?>
                 <?php if ($project['videos']) : ?>
                     <div class="project-videos" data-carousel>
@@ -61,7 +61,7 @@ $images = array_values(array_filter(
                                         </div>
                                     <?php else : ?>
                                         <blockquote class="instagram-media" data-instgrm-permalink="<?= esc_url($video['permalink']) ?>?utm_source=ig_embed" data-instgrm-version="14">
-                                            <a href="<?= esc_url($video['permalink']) ?>" target="_blank" rel="noopener">Beitrag auf Instagram ansehen ↗</a>
+                                            <a href="<?= esc_url($video['permalink']) ?>" target="_blank" rel="noopener">Beitrag auf Instagram ansehen ↗&#xFE0E;</a>
                                         </blockquote>
                                     <?php endif; ?>
                                     <?php if (!empty($video['caption'])) : ?>
@@ -100,7 +100,7 @@ $images = array_values(array_filter(
                                     <span class="pdf-card-text"><?= esc_html($pdf['title']) ?></span>
                                 </a>
                                 <div class="pdf-links">
-                                    <a class="info-link" href="<?= esc_url($pdf['src']) ?>" target="_blank" rel="noopener">PDF öffnen ↗</a>
+                                    <a class="info-link" href="<?= esc_url($pdf['src']) ?>" target="_blank" rel="noopener">PDF öffnen ↗&#xFE0E;</a>
                                     <a class="info-link" href="<?= esc_url($pdf['src']) ?>" download>Herunterladen</a>
                                 </div>
                             </figure>
