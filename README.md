@@ -50,11 +50,14 @@ Einige Fehler waren an meinem Computer gar nicht sichtbar. Erst auf dem iPhone o
 
 
 ## Schwierigkeiten
-Das Projekt wuchs während der Umsetzung: Mein ursprüngliches Konzept war kleiner als das, was am Ende entstanden ist. Unterseiten, Videos, Instagram-Beiträge und PDFs kamen erst nach und nach dazu. Mit jeder neuen Idee musste ich an mehreren Orten gleichzeitig etwas anpassen: bei den Feldern im Backend, beim Laden der Daten, im Template und beim Styling. Dabei den Überblick zu behalten und fortlaufend Entscheidungen zu treffen, war nicht immer einfach und kostete mehr Zeit, als ich eingeplant hatte.
+Das Projekt wuchs während der Umsetzung: 
+Mein ursprüngliches Konzept war kleiner als das, was am Ende entstanden ist. Unterseiten, Videos, Instagram-Beiträge und PDFs kamen erst nach und nach dazu. Mit jeder neuen Idee musste ich an mehreren Orten gleichzeitig etwas anpassen: bei den Feldern im Backend, beim Laden der Daten, im Template und beim Styling. Dabei den Überblick zu behalten und fortlaufend Entscheidungen zu treffen, war nicht immer einfach und kostete mehr Zeit, als ich eingeplant hatte.
 
-Galerien: Die Galerien waren für mich der schwierigste Teil. Zuerst musste ich herausfinden, wo es überhaupt eine Galerie braucht und wie sie sich verhalten soll. Danach kam die technische Umsetzung: Am Desktop soll der Bereich stehen bleiben, bis alle Bilder durchgelaufen sind, auf dem Handy sollen sich die Galerien wischen lassen. Bis beides so funktionierte, wie ich es mir vorgestellt hatte, brauchte es viele Anläufe.
+Galerien: 
+Die Galerien waren für mich der schwierigste Teil. Zuerst musste ich herausfinden, wo es überhaupt eine Galerie braucht und wie sie sich verhalten soll. Danach kam die technische Umsetzung: Am Desktop soll der Bereich stehen bleiben, bis alle Bilder durchgelaufen sind, auf dem Handy sollen sich die Galerien wischen lassen. Bis beides so funktionierte, wie ich es mir vorgestellt hatte, brauchte es viele Anläufe.
 
-Verknüpfung aller Tools: Visual Studio Code, SFTP, Hostpoint, GitHub und WordPress müssen zusammenspielen. Eine Änderung auf GitHub ist nicht automatisch überall, und eine Datei auf dem Server liegt nicht automatisch auf GitHub. So fehlten bei mir auf dem Server plötzlich die Schriftdateien und auf GitHub Teile des Themes. Ich musste beide Stände miteinander abgleichen und vervollständigen. Beim Einrichten landete zudem die Datei mit meinen FTP-Zugangsdaten im Repository. Ich bemerkte es zum Glück und konnte so das Passwort abändern, die alte Datei aus dem Verlauf entfernt und die neue ins`.gitignore` eingetragen.
+Verknüpfung aller Tools: 
+Visual Studio Code, SFTP, Hostpoint, GitHub und WordPress müssen zusammenspielen. Eine Änderung auf GitHub ist nicht automatisch überall, und eine Datei auf dem Server liegt nicht automatisch auf GitHub. So fehlten bei mir auf dem Server plötzlich die Schriftdateien und auf GitHub Teile des Themes. Ich musste beide Stände miteinander abgleichen und vervollständigen. 
 
 ## Ressourcen
 - [Starter-Theme und Anleitungen aus dem IM5-Unterricht](https://github.com/Interaktive-Medien/im5_hs26_wordpresskurs_startertheme) und Videos von Lea Moser
